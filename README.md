@@ -47,6 +47,16 @@ swap was in use. Larger contexts reduce the automatic expert cache and decode th
 The linked report contains the same-day baseline, three matched runs per short prompt and one near-limit
 run per capacity, with raw results and allocation differences.
 
+The chart below shows the existing Coder IQ1_M context sweep's 557-token
+prompt-processing and 64-token generation medians for the original 0.1.40.3
+baseline and the 0.1.41-rebased Orin port. The original port's published
+context-capacity matrix covers this Coder IQ1_M artifact; it does not contain
+the same 1K–256K matrix for the Q2_0 or ISTA-DASLab IQ3_S variants. No new
+performance run was needed to draw this chart; its generator reads the
+committed per-request matrix.
+
+![Coder IQ1_M prompt and generation throughput by configured context on the original Strata Orin port](bench/results/2026-10-08-jetson-orin/charts/coder-iq1m-context-throughput.svg)
+
 See the [phased implementation plan](docs/JETSON_ORIN_PLAN.md),
 [portability tests](bench/results/2026-10-07-jetson-orin/README.md) and
 [real-model results, commands and limits](bench/results/2026-10-08-jetson-orin/README.md).

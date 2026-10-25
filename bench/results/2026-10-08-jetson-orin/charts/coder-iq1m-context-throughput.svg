@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="690" viewBox="0 0 1000 690">
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#202124}.title{font-size:24px;font-weight:700}.sub{font-size:14px;fill:#555}.panel{font-size:16px;font-weight:700}.tick{font-size:12px;fill:#555}.axis{stroke:#444}.grid{stroke:#ddd}.label{font-size:13px}.legend{font-size:14px}</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="90" y="34" class="title">Strata Orin port: Coder IQ1_M throughput by context</text>
+<text x="90" y="60" class="sub">557-token prompt + 64 generated tokens; medians of three runs; MTP spec 4; automatic expert cache</text>
+<line x1="90" y1="83" x2="114" y2="83" stroke="#52677e" stroke-width="3"/>
+<circle cx="102" cy="83" r="4" fill="#52677e"/>
+<text x="121" y="88" class="legend">Original 0.1.40.3 baseline</text>
+<line x1="390" y1="83" x2="414" y2="83" stroke="#087f8c" stroke-width="3"/>
+<circle cx="402" cy="83" r="4" fill="#087f8c"/>
+<text x="421" y="88" class="legend">0.1.41 rebased Orin port</text>
+<text x="90" y="92" class="panel">Prompt processing</text>
+<line x1="90" y1="340.0" x2="965" y2="340.0" class="grid"/>
+<text x="78" y="344.0" text-anchor="end" class="tick">0</text>
+<line x1="90" y1="294.0" x2="965" y2="294.0" class="grid"/>
+<text x="78" y="298.0" text-anchor="end" class="tick">14</text>
+<line x1="90" y1="248.0" x2="965" y2="248.0" class="grid"/>
+<text x="78" y="252.0" text-anchor="end" class="tick">28</text>
+<line x1="90" y1="202.0" x2="965" y2="202.0" class="grid"/>
+<text x="78" y="206.0" text-anchor="end" class="tick">42</text>
+<line x1="90" y1="156.0" x2="965" y2="156.0" class="grid"/>
+<text x="78" y="160.0" text-anchor="end" class="tick">56</text>
+<line x1="90" y1="110.0" x2="965" y2="110.0" class="grid"/>
+<text x="78" y="114.0" text-anchor="end" class="tick">70</text>
+<line x1="90" y1="110" x2="90" y2="340" class="axis"/>
+<line x1="90" y1="340" x2="965" y2="340" class="axis"/>
+<text x="90.0" y="362" text-anchor="middle" class="tick">1K</text>
+<text x="199.4" y="362" text-anchor="middle" class="tick">2K</text>
+<text x="308.8" y="362" text-anchor="middle" class="tick">4K</text>
+<text x="418.1" y="362" text-anchor="middle" class="tick">8K</text>
+<text x="527.5" y="362" text-anchor="middle" class="tick">16K</text>
+<text x="636.9" y="362" text-anchor="middle" class="tick">32K</text>
+<text x="746.2" y="362" text-anchor="middle" class="tick">64K</text>
+<text x="855.6" y="362" text-anchor="middle" class="tick">128K</text>
+<text x="965.0" y="362" text-anchor="middle" class="tick">256K</text>
+<polyline points="90.0,193.8 199.4,182.0 308.8,188.2 418.1,189.2 527.5,189.8 636.9,196.4 746.2,215.8 855.6,239.1 965.0,275.6" fill="none" stroke="#52677e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90.0" cy="193.8" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<circle cx="199.4" cy="182.0" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<circle cx="308.8" cy="188.2" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<circle cx="418.1" cy="189.2" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<circle cx="527.5" cy="189.8" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<circle cx="636.9" cy="196.4" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<circle cx="746.2" cy="215.8" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<circle cx="855.6" cy="239.1" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<circle cx="965.0" cy="275.6" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<polyline points="90.0,130.0 199.4,117.2 308.8,131.7 418.1,131.7 527.5,142.9 636.9,136.0 746.2,137.3 855.6,182.0 965.0,257.9" fill="none" stroke="#087f8c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90.0" cy="130.0" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<circle cx="199.4" cy="117.2" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<circle cx="308.8" cy="131.7" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<circle cx="418.1" cy="131.7" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<circle cx="527.5" cy="142.9" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<circle cx="636.9" cy="136.0" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<circle cx="746.2" cy="137.3" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<circle cx="855.6" cy="182.0" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<circle cx="965.0" cy="257.9" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<text transform="translate(27 225.0) rotate(-90)" text-anchor="middle" class="label">tokens/s</text>
+<text x="90" y="397" class="panel">Token generation</text>
+<line x1="90" y1="630.0" x2="965" y2="630.0" class="grid"/>
+<text x="78" y="634.0" text-anchor="end" class="tick">0</text>
+<line x1="90" y1="587.0" x2="965" y2="587.0" class="grid"/>
+<text x="78" y="591.0" text-anchor="end" class="tick">5</text>
+<line x1="90" y1="544.0" x2="965" y2="544.0" class="grid"/>
+<text x="78" y="548.0" text-anchor="end" class="tick">10</text>
+<line x1="90" y1="501.0" x2="965" y2="501.0" class="grid"/>
+<text x="78" y="505.0" text-anchor="end" class="tick">15</text>
+<line x1="90" y1="458.0" x2="965" y2="458.0" class="grid"/>
+<text x="78" y="462.0" text-anchor="end" class="tick">20</text>
+<line x1="90" y1="415.0" x2="965" y2="415.0" class="grid"/>
+<text x="78" y="419.0" text-anchor="end" class="tick">25</text>
+<line x1="90" y1="415" x2="90" y2="630" class="axis"/>
+<line x1="90" y1="630" x2="965" y2="630" class="axis"/>
+<text x="90.0" y="652" text-anchor="middle" class="tick">1K</text>
+<text x="199.4" y="652" text-anchor="middle" class="tick">2K</text>
+<text x="308.8" y="652" text-anchor="middle" class="tick">4K</text>
+<text x="418.1" y="652" text-anchor="middle" class="tick">8K</text>
+<text x="527.5" y="652" text-anchor="middle" class="tick">16K</text>
+<text x="636.9" y="652" text-anchor="middle" class="tick">32K</text>
+<text x="746.2" y="652" text-anchor="middle" class="tick">64K</text>
+<text x="855.6" y="652" text-anchor="middle" class="tick">128K</text>
+<text x="965.0" y="652" text-anchor="middle" class="tick">256K</text>
+<polyline points="90.0,461.4 199.4,464.0 308.8,448.5 418.1,455.4 527.5,452.0 636.9,459.7 746.2,482.1 855.6,519.1 965.0,553.5" fill="none" stroke="#52677e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90.0" cy="461.4" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<circle cx="199.4" cy="464.0" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<circle cx="308.8" cy="448.5" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<circle cx="418.1" cy="455.4" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<circle cx="527.5" cy="452.0" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<circle cx="636.9" cy="459.7" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<circle cx="746.2" cy="482.1" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<circle cx="855.6" cy="519.1" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<circle cx="965.0" cy="553.5" r="4.5" fill="#52677e" stroke="white" stroke-width="1.5"/>
+<polyline points="90.0,476.9 199.4,453.7 308.8,463.2 418.1,464.0 527.5,452.8 636.9,456.3 746.2,474.3 855.6,519.1 965.0,559.5" fill="none" stroke="#087f8c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="90.0" cy="476.9" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<circle cx="199.4" cy="453.7" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<circle cx="308.8" cy="463.2" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<circle cx="418.1" cy="464.0" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<circle cx="527.5" cy="452.8" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<circle cx="636.9" cy="456.3" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<circle cx="746.2" cy="474.3" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<circle cx="855.6" cy="519.1" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<circle cx="965.0" cy="559.5" r="4.5" fill="#087f8c" stroke="white" stroke-width="1.5"/>
+<text transform="translate(27 522.5) rotate(-90)" text-anchor="middle" class="label">tokens/s</text>
+<text x="527.5" y="680" text-anchor="middle" class="label">Configured context capacity (tokens, log₂ spacing)</text>
+</svg>
